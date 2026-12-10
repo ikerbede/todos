@@ -8,8 +8,8 @@ import { TaskStatus } from '../data-access/task';
   styleUrl: './filters.scss',
 })
 export class Filters {
-  filterChange = output<TaskStatus | undefined>();
-  taskStatusEnum = TaskStatus;
+  readonly filterChange = output<TaskStatus | undefined>();
+  readonly taskStatusEnum = TaskStatus;
 
   filterTasks(status?: TaskStatus): void {
     this.filterChange.emit(status);

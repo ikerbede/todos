@@ -1,0 +1,26 @@
+<a routerLink="/todos">Retour</a>
+@if (taskQuery.data(); as task) {
+  <article>
+    <header>
+      <h1>{{ task.title }}</h1>
+      <app-todo-status [status]="task.status" />
+      @if (task.status !== taskStatusEnum.Completed) {
+        <button (click)="updateTask()">Avancer l'état de la tâche</button>
+      }
+    </header>
+    <p>{{ task.description }}</p>
+    <ul>
+      <li>Créée le {{ task.createdAt | date: 'medium' }}</li>
+      @if (task.status !== taskStatusEnum.NotStarted) {
+        <li>Commencée le {{ task.startedAt | date: 'medium' }}</li>
+      }
+      @if (task.status === taskStatusEnum.Completed) {
+        <li>Terminée le {{ task.completedAt | date: 'medium' }}</li>
+      }
+    </ul>
+  </article>
+} @else if (taskQuery.isLoading()) {
+  <p>En cours de chargement...</p>
+} @else if (taskQuery.error()) {
+  <p>Tâche introuvable</p>
+}

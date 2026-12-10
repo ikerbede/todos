@@ -1,3 +1,0 @@
-@for (task of tasks(); track task.id) {
-  <app-todo [task]="task" (updateTaskStatus)="updateTask(task, $event)" />
-}

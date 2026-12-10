@@ -9,5 +9,5 @@ import { TodoStatusPipe } from './todo-status.pipe';
   styleUrl: './todo-status.scss',
 })
 export class TodoStatus {
-  taskStatus = input.required<TaskStatus>();
+  readonly status = input.required<TaskStatus>();
 }

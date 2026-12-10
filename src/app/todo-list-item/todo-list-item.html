@@ -1,0 +1,4 @@
+<a class="todo-list-item" [routerLink]="['/todos', task().id]">
+  <h1>{{ task().title }}</h1>
+  <app-todo-status [status]="task().status" />
+</a>

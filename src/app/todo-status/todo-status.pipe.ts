@@ -1,11 +1,8 @@
 import { Pipe, PipeTransform } from '@angular/core';
 import { TaskStatus } from '../data-access/task';
 
-@Pipe({
-  name: 'todoStatus',
-})
+@Pipe({ name: 'todoStatus' })
 export class TodoStatusPipe implements PipeTransform {
-
   transform(status: TaskStatus): string {
     switch (status) {
       case TaskStatus.NotStarted:
@@ -15,8 +12,7 @@ export class TodoStatusPipe implements PipeTransform {
       case TaskStatus.Completed:
         return 'Terminée';
       default:
-        return 'Statut inconnu';
+        return 'État indéterminé';
     }
   }
-
 }

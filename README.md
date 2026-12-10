@@ -2,16 +2,20 @@
 
 ## Description
 
-Projet pédagogique d'initiation à Angular.
+Projet pédagogique Angular représentant une liste de tâches à faire afin d'étudier le state management.
 
-## Branches
+## Servir le projet
 
-- [unit-1/typescript](https://github.com/ikerbede/todos/tree/unit-1/typescript)
-- [unit-2/first-component](https://github.com/ikerbede/todos/tree/unit-2/first-component)
-- [unit-3/component-io](https://github.com/ikerbede/todos/tree/unit-3/component-io)
-- [unit-4/form](https://github.com/ikerbede/todos/tree/unit-4/form)
-- [unit-5/http-client](https://github.com/ikerbede/todos/tree/unit-5/http-client)
+1. `npm ci`
+2. `npm run start`
+3. `npx json-server public/db.json`
 
 ## Stackblitz
 
 Le projet todos est également accessible et éditable en ligne via `Stackblitz` : [https://stackblitz.com/~/github.com/ikerbede/todos](https://stackblitz.com/~/github.com/ikerbede/todos)
+
+## Resources
+
+- [Documentation Angular officielle](https://angular.dev/overview)
+- [Documentation Tanstack Query Angular](https://tanstack.com/query/latest/docs/framework/angular/overview)
+- [Présentation de la lib sur Youtube en FR](https://www.youtube.com/watch?v=CigA19b8wTM)

@@ -1,0 +1,11 @@
+<section id="todos">
+  <app-filters (filterChange)="filterTasks($event)" />
+  @if (todosQuery.isPending()) {
+    <p>En cours de chargement...</p>
+  } @else if (todosQuery.isError()) {
+    <p>Erreur de récupération</p>
+  } @else if (todosQuery.data(); as todos) {
+    <app-todo-list [tasks]="todos" />
+  }
+</section>
+<app-todo-form />

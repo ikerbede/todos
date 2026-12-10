@@ -1,0 +1,12 @@
+@let tasksData = tasks();
+@if (tasksData.length) {
+  <ul class="todo-list">
+    @for (task of tasksData; track task.id) {
+      <li>
+        <app-todo-list-item [task]="task" />
+      </li>
+    }
+  </ul>
+} @else {
+  <p>Aucune tâche ne correspond à cette recherche</p>
+}
