@@ -1,0 +1,18 @@
+.todo-list-item {
+  width: 600px;
+  padding: 1rem 2rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1px solid black;
+  border-radius: 8px;
+
+  color: black;
+  text-decoration: solid;
+}
+
+.todo-list-item > h1 {
+  margin: 0;
+}
